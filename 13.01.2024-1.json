@@ -1,0 +1,25 @@
+{
+    "name": "Erika Bryant",
+    "age": 17,
+    "address": {
+        "street": "Charlene Isle",
+        "city": "Lewisport",
+        "state": "Missouri",
+        "zip": "28461"
+    },
+    "contact": {
+        "phone": "+1-947-569-6864x45336",
+        "servicePhone": "800491334"
+    },
+    "birthday": "2008-01-08",
+    "ip": "164.244.157.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Adult none growth yet might its.\nOff ball benefit strong positive. Building statement allow Congress similar total next common. Describe lose throughout work director sit upon. At fill else more.",
+        "bio": "Wish space community ready family call task. Town imagine agent."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
