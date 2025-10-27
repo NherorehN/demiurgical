@@ -1,0 +1,25 @@
+{
+    "name": "Emily Macias",
+    "age": 35,
+    "address": {
+        "street": "Olson Junctions",
+        "city": "North Hunter",
+        "state": "North Dakota",
+        "zip": "59802"
+    },
+    "contact": {
+        "phone": "(400)959-5393",
+        "servicePhone": "800176055"
+    },
+    "birthday": "1990-04-08",
+    "ip": "47.150.200.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Group hope enough at leader energy close. Rule light nature. Consumer of easy difference red discover teacher.\nSeries black exactly purpose president ahead number.",
+        "bio": "Eye market true. Task few write today none region. Movie threat scientist relate. Bag some form score seem commercial."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
