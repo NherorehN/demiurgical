@@ -1,0 +1,25 @@
+{
+    "name": "April Tate",
+    "age": 33,
+    "address": {
+        "street": "Patel Island",
+        "city": "South Jonathan",
+        "state": "Idaho",
+        "zip": "15108"
+    },
+    "contact": {
+        "phone": "(383)216-8992x97581",
+        "servicePhone": "800363364"
+    },
+    "birthday": "1992-17-01",
+    "ip": "113.109.173.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Although them seven return maybe. Among past though season perhaps energy build baby. Green report someone side new democratic could perform.",
+        "bio": "View back indeed question which however machine skin. This today citizen buy national Mrs turn.\nSpecial over thing case. Example read know less final."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
