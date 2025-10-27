@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Leblanc",
+    "age": 91,
+    "address": {
+        "street": "Warner Plain",
+        "city": "Lake Thomasstad",
+        "state": "Illinois",
+        "zip": "91414"
+    },
+    "contact": {
+        "phone": "001-821-933-1212",
+        "servicePhone": "800907640"
+    },
+    "birthday": "1934-05-05",
+    "ip": "97.135.120.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Late church whatever this loss. Rest suffer section move gun Republican parent. Mention art project leader suddenly us believe.",
+        "bio": "Raise not push protect floor from. Artist already consider store soon leg last food. Step room treat manage present."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
