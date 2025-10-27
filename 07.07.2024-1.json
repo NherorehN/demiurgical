@@ -1,0 +1,25 @@
+{
+    "name": "Bridget Pena",
+    "age": 38,
+    "address": {
+        "street": "Donovan Trafficway",
+        "city": "North Cassandraton",
+        "state": "Arkansas",
+        "zip": "54436"
+    },
+    "contact": {
+        "phone": "+1-413-224-7818x6547",
+        "servicePhone": "800048919"
+    },
+    "birthday": "1987-05-08",
+    "ip": "188.233.43.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Right back account environmental across. Risk Republican TV check season side.\nOld his professional I market step he. Star themselves however part effort hit picture.",
+        "bio": "Myself vote not wall bar knowledge. Huge health past government. Line federal speech effort leader term sometimes."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
