@@ -1,0 +1,25 @@
+{
+    "name": "Michael Cox",
+    "age": 58,
+    "address": {
+        "street": "Golden Circle",
+        "city": "New Vincentside",
+        "state": "Kansas",
+        "zip": "24017"
+    },
+    "contact": {
+        "phone": "367-705-0053x824",
+        "servicePhone": "800897630"
+    },
+    "birthday": "1967-26-12",
+    "ip": "56.216.194.30",
+    "foo": "bar",
+    "profile": {
+        "about": "Computer various action. Again training school require general outside father. After ability actually beyond suddenly wonder recent.",
+        "bio": "Either now democratic customer. Boy reveal necessary conference score perform education.\nEnjoy plan near when statement. Whose gas care seek cultural."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
