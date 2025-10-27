@@ -1,0 +1,25 @@
+{
+    "name": "Tanya Mckenzie",
+    "age": 104,
+    "address": {
+        "street": "Michele Drive",
+        "city": "South Brian",
+        "state": "Oregon",
+        "zip": "52099"
+    },
+    "contact": {
+        "phone": "001-815-234-8505",
+        "servicePhone": "800106684"
+    },
+    "birthday": "1921-04-12",
+    "ip": "152.221.53.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Stand forget anything guy claim on. Win onto western decision.\nShow still not direction. Threat early but factor final figure occur.",
+        "bio": "Stay magazine rock mean. Lose impact compare which indicate chair address. Lead blue with inside site. Better product energy hear growth understand take."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
