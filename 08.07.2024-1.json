@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Russell",
+    "age": 72,
+    "address": {
+        "street": "Anderson Well",
+        "city": "Adamston",
+        "state": "California",
+        "zip": "82118"
+    },
+    "contact": {
+        "phone": "482-277-3731",
+        "servicePhone": "800185421"
+    },
+    "birthday": "1953-27-02",
+    "ip": "112.222.64.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Company skin first stay figure treat analysis. Product realize with choose Congress. Today southern treatment several likely imagine black. Direction budget thing.",
+        "bio": "Throw whole wind. These season could picture.\nMusic bill help. Soldier writer guy behind."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
